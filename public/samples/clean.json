@@ -1,0 +1,313 @@
+{
+  "meta": {
+    "schemaVersion": "1.0",
+    "title": "Malabar Spice Trading Private Limited — clean sample",
+    "generatedAt": "2026-12-28",
+    "disclaimer": "Synthetic sample data for the FileSure take-home project. Not a real company."
+  },
+  "company": {
+    "name": "Malabar Spice Trading Private Limited",
+    "cin": "U15490KL2014PTC036987",
+    "status": "Active",
+    "incorporatedOn": "2014-07-21",
+    "industry": "Spices processing & exports",
+    "registeredOffice": "18/402, Netaji Road, Kozhikode, Kerala 673001",
+    "authorisedCapital": 60000000,
+    "paidUpCapital": 40000000,
+    "directors": [
+      {
+        "name": "Anitha Menon",
+        "din": "06451234",
+        "designation": "Managing Director",
+        "appointedOn": "2014-07-21"
+      },
+      {
+        "name": "Rajesh Nair",
+        "din": "07123456",
+        "designation": "Director",
+        "appointedOn": "2016-09-01"
+      }
+    ]
+  },
+  "filings": [
+    {
+      "id": "CL-004",
+      "srn": "CL23CHG01",
+      "form": "CHG-1",
+      "filedAt": "2022-07-11",
+      "status": "Filed",
+      "normalFee": 200,
+      "summary": "Creation of a working-capital charge.",
+      "charge": {
+        "chargeId": "1005587120",
+        "holderName": "Malabar Mercantile Bank Limited",
+        "amount": 45000000,
+        "chargeType": "creation",
+        "effectiveDate": "2022-07-01"
+      }
+    },
+    {
+      "id": "CL-001",
+      "srn": "CL22ADT01",
+      "form": "ADT-1",
+      "filedAt": "2022-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Appointment of statutory auditor (M/s Nair & Co.) for five years."
+    },
+    {
+      "id": "CL-002",
+      "srn": "CL22AOC01",
+      "form": "AOC-4",
+      "filedAt": "2022-10-21",
+      "periodLabel": "FY 2021-22",
+      "periodEnd": "2022-03-31",
+      "agmDate": "2022-09-29",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2021-22.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 284000000,
+        "otherIncome": 1800000,
+        "totalIncome": 285800000,
+        "totalExpenses": 247000000,
+        "profitBeforeTax": 38800000,
+        "taxExpense": 9800000,
+        "netProfit": 29000000,
+        "financeCosts": 3500000
+      }
+    },
+    {
+      "id": "CL-003",
+      "srn": "CL22MGT01",
+      "form": "MGT-7A",
+      "filedAt": "2022-11-22",
+      "periodLabel": "FY 2021-22",
+      "periodEnd": "2022-03-31",
+      "agmDate": "2022-09-29",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2021-22.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Anitha Menon",
+            "din": "06451234",
+            "designation": "Managing Director",
+            "appointedOn": "2014-07-21"
+          },
+          {
+            "name": "Rajesh Nair",
+            "din": "07123456",
+            "designation": "Director",
+            "appointedOn": "2016-09-01"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CL-005",
+      "srn": "CL23AOC01",
+      "form": "AOC-4",
+      "filedAt": "2023-10-20",
+      "periodLabel": "FY 2022-23",
+      "periodEnd": "2023-03-31",
+      "agmDate": "2023-09-28",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2022-23.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 346000000,
+        "otherIncome": 2200000,
+        "totalIncome": 348200000,
+        "totalExpenses": 296500000,
+        "profitBeforeTax": 51700000,
+        "taxExpense": 13000000,
+        "netProfit": 38700000,
+        "financeCosts": 3800000,
+        "comparatives": {
+          "periodEnd": "2022-03-31",
+          "revenueFromOperations": 284000000,
+          "otherIncome": 1800000,
+          "totalIncome": 285800000,
+          "totalExpenses": 247000000,
+          "profitBeforeTax": 38800000,
+          "taxExpense": 9800000,
+          "netProfit": 29000000,
+          "financeCosts": 3500000
+        }
+      }
+    },
+    {
+      "id": "CL-006",
+      "srn": "CL23MGT01",
+      "form": "MGT-7A",
+      "filedAt": "2023-11-20",
+      "periodLabel": "FY 2022-23",
+      "periodEnd": "2023-03-31",
+      "agmDate": "2023-09-28",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2022-23.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Anitha Menon",
+            "din": "06451234",
+            "designation": "Managing Director",
+            "appointedOn": "2014-07-21"
+          },
+          {
+            "name": "Rajesh Nair",
+            "din": "07123456",
+            "designation": "Director",
+            "appointedOn": "2016-09-01"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CL-011",
+      "srn": "CL25ADT01",
+      "form": "ADT-1",
+      "filedAt": "2024-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Re-appointment of statutory auditor (M/s Nair & Co.) for five years."
+    },
+    {
+      "id": "CL-007",
+      "srn": "CL24AOC01",
+      "form": "AOC-4",
+      "filedAt": "2024-10-22",
+      "periodLabel": "FY 2023-24",
+      "periodEnd": "2024-03-31",
+      "agmDate": "2024-09-30",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2023-24.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 412000000,
+        "otherIncome": 2700000,
+        "totalIncome": 414700000,
+        "totalExpenses": 345500000,
+        "profitBeforeTax": 69200000,
+        "taxExpense": 17400000,
+        "netProfit": 51800000,
+        "financeCosts": 4100000,
+        "comparatives": {
+          "periodEnd": "2023-03-31",
+          "revenueFromOperations": 346000000,
+          "otherIncome": 2200000,
+          "totalIncome": 348200000,
+          "totalExpenses": 296500000,
+          "profitBeforeTax": 51700000,
+          "taxExpense": 13000000,
+          "netProfit": 38700000,
+          "financeCosts": 3800000
+        }
+      }
+    },
+    {
+      "id": "CL-008",
+      "srn": "CL24MGT01",
+      "form": "MGT-7A",
+      "filedAt": "2024-11-21",
+      "periodLabel": "FY 2023-24",
+      "periodEnd": "2024-03-31",
+      "agmDate": "2024-09-30",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2023-24.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Anitha Menon",
+            "din": "06451234",
+            "designation": "Managing Director",
+            "appointedOn": "2014-07-21"
+          },
+          {
+            "name": "Rajesh Nair",
+            "din": "07123456",
+            "designation": "Director",
+            "appointedOn": "2016-09-01"
+          }
+        ]
+      }
+    },
+    {
+      "id": "CL-009",
+      "srn": "CL25AOC01",
+      "form": "AOC-4",
+      "filedAt": "2025-10-21",
+      "periodLabel": "FY 2024-25",
+      "periodEnd": "2025-03-31",
+      "agmDate": "2025-09-29",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2024-25.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 501000000,
+        "otherIncome": 3100000,
+        "totalIncome": 504100000,
+        "totalExpenses": 411800000,
+        "profitBeforeTax": 92300000,
+        "taxExpense": 23200000,
+        "netProfit": 69100000,
+        "financeCosts": 4400000,
+        "comparatives": {
+          "periodEnd": "2024-03-31",
+          "revenueFromOperations": 412000000,
+          "otherIncome": 2700000,
+          "totalIncome": 414700000,
+          "totalExpenses": 345500000,
+          "profitBeforeTax": 69200000,
+          "taxExpense": 17400000,
+          "netProfit": 51800000,
+          "financeCosts": 4100000
+        }
+      }
+    },
+    {
+      "id": "CL-010",
+      "srn": "CL25MGT01",
+      "form": "MGT-7A",
+      "filedAt": "2025-11-20",
+      "periodLabel": "FY 2024-25",
+      "periodEnd": "2025-03-31",
+      "agmDate": "2025-09-29",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2024-25.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Anitha Menon",
+            "din": "06451234",
+            "designation": "Managing Director",
+            "appointedOn": "2014-07-21"
+          },
+          {
+            "name": "Rajesh Nair",
+            "din": "07123456",
+            "designation": "Director",
+            "appointedOn": "2016-09-01"
+          }
+        ]
+      }
+    }
+  ]
+}

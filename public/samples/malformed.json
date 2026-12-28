@@ -1,0 +1,11 @@
+{
+  "company": { "name": "Syntax Error Textiles Private Limited" },
+  "filings": [
+    {
+      "id": "BAD-001",
+      "srn": "AA2410001",
+      "form": "AOC-4",
+      "filedAt": "2024-10-25",
+    }
+  ]
+}
