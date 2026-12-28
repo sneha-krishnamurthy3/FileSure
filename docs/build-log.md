@@ -43,6 +43,8 @@ These are the actual failures from this build, not reconstructed examples.
 
 ### 4.1 Profit chart axis read 0, 2, 3, 5, 6
 
+(Also one of five issues found during screenshot review — see 4.2–4.6.)
+
 - **How it was noticed:** the first desktop screenshot of the money section showed the net-profit axis labelled `0, 2, 3, 5, 6`. The ticks were really 0, 1.5, 3, 4.5, 6; the axis formatting code dropped all decimals whenever the step was at least 1 in the displayed unit, so 1.5 rounded to 2 and 4.5 rounded to 5.
 - **Why it mattered:** a reader would see uneven gridlines on a financial chart and lose trust in every other number. An automated pass would not have caught this; it came from looking at the screenshot.
 - **Fix:** moved axis selection into `src/domain/axis.ts`. The chart now chooses a tick count from 4, 5, 3, 6 or 8 that gives a clean step in the displayed unit, and computes decimal places from the exact step.
@@ -73,7 +75,13 @@ These are the actual failures from this build, not reconstructed examples.
   - The hidden upload `<input type="file">` had no accessible name. **Fix:** added `aria-label="Choose a JSON filing pack"`.
 - **After the fixes:** 0 violations on demo desktop/mobile, clean, empty, wrong, malformed, large, and the dialog on desktop and mobile.
 
-### 4.6 Layout and colour checks after visual review
+### 4.6 A wrong-type value was described as a missing field
+
+- **How it was noticed:** reading the desktop screenshot of the “wrong shape” state, the field `filings[1].financials.revenueFromOperations` was described as “Required field is missing.” even though the sample supplies the string `"many"` there. The message helper treated every Zod `invalid_type` issue as missing because it checked an `input` property that was not present on the issue object.
+- **Why it mattered:** an error message that tells someone to add a field that is already there sends them in circles. The right message is “Expected number, received string.”
+- **Fix:** only `received undefined` is now treated as a missing field; other type errors keep Zod's own explanation. `tests/validation.test.ts` now asserts the exact message for a string in a number field as well as the missing-field message.
+
+### 4.7 Layout and colour checks after visual review
 
 - Muted text was darkened from `#68766f` to `#58665f` after checking contrast against the paper background (4.19:1 → 5.00:1), and the footer fine print opacity was raised.
 - Footer was anchored to the bottom of short states (empty/error) using a flex column layout, while longer pages keep their spacing via section bottom padding.
@@ -87,7 +95,8 @@ These are the actual failures from this build, not reconstructed examples.
 | `npm test` | **44 tests / 5 files pass** |
 | `npm run build` | Pass (static output in `dist/`) |
 | `npm run qa:browser` | All checks pass — 3 viewports (1440 / 390 / 360), five test packs, filters, charts, show-more, table, dialog Escape, uploads (valid, zero-byte, >5 MB), downloads byte-for-byte |
-| `node scripts/a11y-check.mjs` | 0 violations across 9 views |
+| `node scripts/a11y-check.mjs` | 0 violations across 9 views (run locally and against the live URL) |
+| Lighthouse (live URL) | Performance 98 · Accessibility 100 · Best Practices 96 · SEO 100 (LCP 1.9 s, CLS 0, TBT 0 ms on that run) |
 | Manual screenshots | Desktop + mobile, demo + clean + empty + wrong + malformed + large + dialog + open filing row reviewed |
 
 ## 6. Honest notes

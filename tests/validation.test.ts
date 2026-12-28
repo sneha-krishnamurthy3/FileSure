@@ -53,8 +53,14 @@ describe('friendly input errors', () => {
     );
     const missingSrn = (error.problems ?? []).find((problem) => problem.path === 'filings[0].srn');
     expect(missingSrn?.message).toBe('Required field is missing.');
+    const wrongType = (error.problems ?? []).find(
+      (problem) => problem.path === 'filings[1].financials.revenueFromOperations',
+    );
+    expect(wrongType?.message).toBe('Expected number, received string.');
+    const badUnit = (error.problems ?? []).find((problem) => problem.path === 'filings[1].financials.unit');
+    expect(badUnit?.message).toContain('Invalid option');
     const badDate = (error.problems ?? []).find((problem) => problem.path === 'filings[0].filedAt');
-    expect(badDate?.message.length).toBeGreaterThan(5);
+    expect(badDate?.message).toMatch(/date|calendar/i);
   });
 
   it('rejects {} with clear paths', () => {

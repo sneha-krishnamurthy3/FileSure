@@ -140,7 +140,7 @@ function formatPath(path: PropertyKey[] | undefined): string {
 
 function humanizeIssue(issue: ZodLikeIssue): InputProblem {
   const raw = issue.message ?? 'Invalid value';
-  const isMissing = issue.code === 'invalid_type' && (issue.input === undefined || /received undefined/i.test(raw));
+  const isMissing = issue.code === 'invalid_type' && /received undefined/i.test(raw);
   let message = isMissing ? 'Required field is missing' : raw.replace(/^Invalid input:\s*/i, '');
   message = message.charAt(0).toUpperCase() + message.slice(1);
   if (!/[.!?]$/.test(message)) message += '.';

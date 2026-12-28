@@ -156,7 +156,8 @@ npm run export:chat  # regenerate ai-chats/ from this OpenCode session
 - 44 Vitest tests: demo findings and corrected values, exact finding count, clean pack zero findings, large pack, single-year pack, loss-making year, no-financials pack, malformed/wrong-shape/empty validation, formatting and axis ticks.
 - Browser QA: desktop 1440px, mobile 390px and small 360px — filters, chart-to-timeline selection, show-more lists, data table, all five sample packs, dialog Escape, empty/oversized upload, download byte-for-byte equality. All checks pass.
 - axe-core (WCAG 2 A/AA + best-practice tags) across nine views (desktop, mobile, clean, empty, wrong, malformed, large, dialog desktop/mobile): **0 violations**.
-- Manual visual review at each breakpoint. Four UI issues were found this way and fixed; they are recorded in the build log.
+- Lighthouse against the live GitHub Pages URL: **Performance 98 · Accessibility 100 · Best Practices 96 · SEO 100** (LCP 1.9 s, CLS 0, TBT 0 ms on that run; performance varies with network).
+- Manual visual review at each breakpoint. Five issues were found this way and fixed (axis labels, selected year chip, broken checklist layout, clean-pack footnote, misleading wrong-type message); they are recorded in the build log.
 
 ---
 
