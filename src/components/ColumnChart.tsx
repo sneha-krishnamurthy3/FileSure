@@ -292,6 +292,7 @@ export function ColumnChart({ points, kind, title, subtitle, selectedFy, onSelec
                       y={round2(positive ? yValue - 7 : yValue + 15)}
                       textAnchor="middle"
                       className={`chart-value${selected ? ' is-selected' : ''}`}
+                      aria-hidden="true"
                     >
                       {scaledNumber(point.value as number, divisor, 2)}
                     </text>
@@ -303,6 +304,7 @@ export function ColumnChart({ points, kind, title, subtitle, selectedFy, onSelec
                       y={height - 9}
                       textAnchor="middle"
                       className={`chart-x-label${selected ? ' is-selected' : ''}`}
+                      aria-hidden="true"
                     >
                       {point.shortLabel}
                     </text>
