@@ -228,11 +228,12 @@ export function ColumnChart({ points, kind, title, subtitle, selectedFy, onSelec
                 fill = selected ? COLORS.lossSelected : COLORS.loss;
               }
 
+              const visibleFyLabel = showXLabels && labelIndices.has(index) ? point.shortLabel : null;
               const ariaLabel = isMissing
-                ? `${point.fyLabel}: no audited financials on file. Select to jump to this year.`
-                : `${point.fyLabel}: ${title} ${formatRupeesWord(point.value)}${
-                    point.restated ? ', restated' : point.corrected ? ', adjusted from the filing' : ''
-                  }. Select to jump to this year.`;
+                ? `${visibleFyLabel ? `${visibleFyLabel} · ` : ''}${point.fyLabel}: no audited financials on file. Select to jump to this year.`
+                : `${visibleFyLabel ? `${visibleFyLabel} · ` : ''}${point.fyLabel}: ${title} ${formatRupeesWord(point.value)} (${
+                    formatCompactRupees(point.value)
+                  })${point.restated ? ', restated' : point.corrected ? ', adjusted from the filing' : ''}. Select to jump to this year.`;
 
               return (
                 <g
