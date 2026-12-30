@@ -5,7 +5,7 @@
 A first-time visitor should understand what happened to a company in about a minute: the year-by-year story, how revenue and profit moved, and every problem hidden in the raw filings — including how it was handled.
 
 **Live page:** https://sneha-krishnamurthy3.github.io/FileSure/  
-(No sign-in. Works on a phone and a laptop. GitHub Pages serves the production build from the `gh-pages` branch; `main` holds the source.)
+(No sign-in. Works on a phone and a laptop. GitHub Pages serves the production build from the `gh-pages` branch; `main` holds the source and the walkthrough video.)
 
 **Walkthrough video (6 min 34 s, 1080p):** [Watch the video](https://sneha-krishnamurthy3.github.io/FileSure/watch.html) · [Direct MP4](https://sneha-krishnamurthy3.github.io/FileSure/walkthrough.mp4)
 
