@@ -3,8 +3,8 @@
 - **Session:** `ses_d44689c9effeOg6XL0Oe26uwZZ`
 - **Title:** FileSure take-home project plan
 - **Agent / model:** build · `opencode-go/deepseek-v4.1-flash`
-- **Turns in this session:** 2 user messages · 180 assistant messages · 257 tool calls
-- **Exported:** 28 Dec 2026, 4:32:22 pm IST
+- **Turns in this session:** 3 user messages · 202 assistant messages · 280 tool calls
+- **Exported:** 30 Dec 2026, 8:12:14 pm IST
 - **Source:** OpenCode raw session export (`opencode session export`), converted to Markdown by `scripts/export-chat.mjs`
 
 > **How to read this export.** Every user message and every assistant reply from the OpenCode session is reproduced verbatim below, in order. Each assistant turn also notes how many tools it used. Tool inputs, tool outputs and hidden model reasoning are not part of the conversation text shown in the chat interface; the complete trace with every tool call and result is in `2026-12-28-filesure-opencode-chat-with-tools.md` in this folder. OpenCode does not provide public share links, so these Markdown files are the chat record. No message has been edited or rewritten.
@@ -1352,5 +1352,201 @@ There are no previous chats
 ## Assistant · 28 Dec 2026, 4:31:55 pm IST
 
 *Tool activity: 2 calls (edit ×1, shell ×1). Full inputs and outputs are in the trace file.*
+
+---
+
+## Assistant · 28 Dec 2026, 4:32:08 pm IST
+
+*Tool activity: 1 call (shell ×1). Full inputs and outputs are in the trace file.*
+
+---
+
+## Assistant · 28 Dec 2026, 4:32:22 pm IST
+
+*Tool activity: 1 call (shell ×1). Full inputs and outputs are in the trace file.*
+
+---
+
+## Assistant · 28 Dec 2026, 4:32:39 pm IST
+
+*Tool activity: 1 call (shell ×1). Full inputs and outputs are in the trace file.*
+
+---
+
+## Assistant · 28 Dec 2026, 4:32:52 pm IST
+
+*Tool activity: 1 call (shell ×1). Full inputs and outputs are in the trace file.*
+
+---
+
+## Assistant · 28 Dec 2026, 4:33:06 pm IST
+
+Built and deployed. Here is where everything stands.
+
+## Live project
+
+- **Live page:** https://sneha-krishnamurthy3.github.io/FileSure/
+- **Repository:** https://github.com/sneha-krishnamurthy3/FileSure
+- **Source:** `main` branch · **Live build:** `gh-pages` branch (GitHub Pages)
+
+No sign-in needed. It opens on desktop and mobile.
+
+## What is built
+
+- **Company story hero** — the whole story in two sentences: *“Revenue doubled in five years. Profit grew just 24%.”* Plus four KPIs and a company record card.
+- **Year-by-year timeline** — six financial years, corporate events, and an honest blank card for the missing FY 2021-22.
+- **Money section** — custom revenue and net-profit charts, a growth-gap comparison card, and an accessible data table. Missing years stay gaps.
+- **Findings section** — all eight planted problems detected by code, each with evidence, what was done, and why it matters:
+  - 5 adjusted
+  - 2 flagged for review
+  - 1 compliance note
+- **Filing trail** — all 21 raw records including the excluded duplicate, expandable raw payloads, and a download button that returns the original JSON byte-for-byte.
+- **Working edge states** — upload your own JSON, or use the built-in test packs:
+  - `/?pack=clean` — zero findings
+  - `/?pack=empty`
+  - `/?pack=wrong`
+  - `/?pack=malformed`
+  - `/?pack=large` — 24 years, 99 filings, long names
+
+## Verification
+
+- **44 unit tests pass** across 5 test files.
+- **Browser QA passes** against the live URL at 1440px, 390px and 360px — including all sample packs, chart/timeline selection, uploads, the 5 MB rejection, and byte-for-byte download checks.
+- **axe-core:** 0 violations across 9 views.
+- **Lighthouse on the live URL:** Performance 98 · Accessibility 100 · Best Practices 96 · SEO 100.
+- Five real UI/content issues were caught during screenshot and QA review. The main one: the first profit chart axis showed **0, 2, 3, 5, 6** because ticks of 1.5 and 4.5 were rounded. Fixed in `src/domain/axis.ts`, guarded by regression tests, with before/after screenshots in `docs/evidence/`.
+
+## AI chats and docs
+
+All AI chats are in the repo:
+
+- `ai-chats/2026-12-28-filesure-opencode-chat.md` — **readable transcript**, 45 KB, both user messages in full plus every assistant reply.
+- `ai-chats/2026-12-28-filesure-opencode-chat-with-tools.md` — **complete trace** including every tool call and result.
+- `docs/build-log.md` — real mistakes, how they were found, how they were fixed.
+- `docs/decisions.md` — decisions and trade-offs for the interview.
+- `docs/known-issues.md` — answer key for the eight planted problems.
+
+## What you still need to do
+
+**The video is not recorded — it has to be you.** The project is not reviewed without it.
+
+A few notes for recording (not a script — talk naturally):
+
+- Open the live page and use it like a customer: hero → timeline → charts → findings → download.
+- Trace one thread from raw filing to result, e.g. the FY 2020-21 unit mislabel or the FY 2022-23 net-profit error.
+- Explain two decisions: static browser app with no backend; adjust only what can be recomputed, flag conflicts and missing years.
+- Show the real AI mistake: the profit axis reading `0, 2, 3, 5, 6`. Use `docs/evidence/axis-ticks-before.png` and `axis-ticks-after.png`, and explain how it was caught and fixed.
+- Show the clean and wrong-shape states briefly, plus mobile width.
+- Camera on, screen shared, under 10 minutes (5–6 is ideal). Do not read from a script.
+
+Then submit the live link, repo link, and video from the **Send your work** tab well before **31 December, 11:59 pm IST**. If you want the video link in the README too, add it before submitting.
+
+---
+
+## User · 30 Dec 2026, 8:05:37 pm IST
+
+There is a video in the folder, make it public accessible and also give me the share chat link
+
+---
+
+## Assistant · 30 Dec 2026, 8:05:37 pm IST
+
+*Tool activity: 2 calls (shell ×2). Full inputs and outputs are in the trace file.*
+
+---
+
+## Assistant · 30 Dec 2026, 8:06:02 pm IST
+
+*Tool activity: 1 call (shell ×1). Full inputs and outputs are in the trace file.*
+
+---
+
+## Assistant · 30 Dec 2026, 8:06:25 pm IST
+
+*Tool activity: 1 call (shell ×1). Full inputs and outputs are in the trace file.*
+
+---
+
+## Assistant · 30 Dec 2026, 8:06:53 pm IST
+
+*Tool activity: 1 call (shell ×1). Full inputs and outputs are in the trace file.*
+
+---
+
+## Assistant · 30 Dec 2026, 8:07:06 pm IST
+
+*Tool activity: 1 call (shell ×1). Full inputs and outputs are in the trace file.*
+
+---
+
+## Assistant · 30 Dec 2026, 8:07:17 pm IST
+
+*Tool activity: 1 call (shell ×1). Full inputs and outputs are in the trace file.*
+
+---
+
+## Assistant · 30 Dec 2026, 8:07:32 pm IST
+
+*Tool activity: 1 call (execute ×1). Full inputs and outputs are in the trace file.*
+
+---
+
+## Assistant · 30 Dec 2026, 8:07:55 pm IST
+
+*Tool activity: 2 calls (write ×1, shell ×1). Full inputs and outputs are in the trace file.*
+
+---
+
+## Assistant · 30 Dec 2026, 8:08:27 pm IST
+
+*Tool activity: 1 call (edit ×1). Full inputs and outputs are in the trace file.*
+
+---
+
+## Assistant · 30 Dec 2026, 8:08:40 pm IST
+
+*Tool activity: 1 call (edit ×1). Full inputs and outputs are in the trace file.*
+
+---
+
+## Assistant · 30 Dec 2026, 8:08:55 pm IST
+
+*Tool activity: 1 call (shell ×1). Full inputs and outputs are in the trace file.*
+
+---
+
+## Assistant · 30 Dec 2026, 8:09:18 pm IST
+
+*Tool activity: 1 call (shell ×1). Full inputs and outputs are in the trace file.*
+
+---
+
+## Assistant · 30 Dec 2026, 8:10:00 pm IST
+
+*Tool activity: 1 call (shell ×1). Full inputs and outputs are in the trace file.*
+
+---
+
+## Assistant · 30 Dec 2026, 8:10:55 pm IST
+
+*Tool activity: 1 call (shell ×1). Full inputs and outputs are in the trace file.*
+
+---
+
+## Assistant · 30 Dec 2026, 8:11:14 pm IST
+
+*Tool activity: 1 call (shell ×1). Full inputs and outputs are in the trace file.*
+
+---
+
+## Assistant · 30 Dec 2026, 8:11:32 pm IST
+
+*Tool activity: 1 call (read ×1). Full inputs and outputs are in the trace file.*
+
+---
+
+## Assistant · 30 Dec 2026, 8:11:44 pm IST
+
+*Tool activity: 1 call (read ×1). Full inputs and outputs are in the trace file.*
 
 ---

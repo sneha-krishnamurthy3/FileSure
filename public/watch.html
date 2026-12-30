@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#f5f0e5" />
+    <meta
+      name="description"
+      content="Walkthrough video for FileSure Company Stories: a filings-to-story reader with tested data-quality rules. Presenter edition, 6 minutes 34 seconds."
+    />
+    <title>Walkthrough video · FileSure Company Stories</title>
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <style>
+      :root {
+        --paper: #f5f0e5;
+        --card: #fffdf8;
+        --ink: #13251f;
+        --ink-soft: #33463f;
+        --muted: #58665f;
+        --line: rgba(19, 37, 31, 0.14);
+        --line-strong: rgba(19, 37, 31, 0.24);
+        --green: #1f5c47;
+        --green-deep: #143d2f;
+        --mint: #e1ede5;
+        --gold: #d9a441;
+        --serif: Georgia, 'Times New Roman', serif;
+        --sans: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        min-height: 100vh;
+        margin: 0;
+        color: var(--ink);
+        font-family: var(--sans);
+        line-height: 1.6;
+        background-color: var(--paper);
+        background-image:
+          radial-gradient(900px 520px at 92% -6%, rgba(217, 164, 65, 0.17), transparent 62%),
+          radial-gradient(820px 500px at -8% 1%, rgba(47, 111, 88, 0.12), transparent 60%);
+        background-repeat: no-repeat;
+        -webkit-font-smoothing: antialiased;
+      }
+      a {
+        color: var(--green);
+      }
+      :focus-visible {
+        outline: 2.5px solid var(--green);
+        outline-offset: 3px;
+        border-radius: 6px;
+      }
+      .wrap {
+        width: 100%;
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: 26px 20px 64px;
+      }
+      .top {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        padding-bottom: 22px;
+        border-bottom: 1px solid var(--line);
+      }
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--ink);
+        font-weight: 800;
+        font-size: 18px;
+        letter-spacing: -0.02em;
+        text-decoration: none;
+      }
+      .brand-mark {
+        width: 34px;
+        height: 34px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 10px;
+        background: var(--green);
+        color: #fffdf8;
+        font-size: 16px;
+      }
+      .brand-sub {
+        font-family: var(--serif);
+        font-style: italic;
+        font-weight: 500;
+        color: var(--ink-soft);
+      }
+      .top a.back {
+        font-size: 13px;
+        font-weight: 700;
+        text-decoration: none;
+        padding: 9px 15px;
+        border: 1px solid var(--line-strong);
+        border-radius: 999px;
+        background: rgba(255, 253, 248, 0.45);
+      }
+      .top a.back:hover {
+        background: var(--card);
+      }
+      .hero {
+        padding: 34px 0 24px;
+      }
+      .kicker {
+        margin: 0 0 12px;
+        color: var(--green);
+        font-size: 11px;
+        font-weight: 800;
+        letter-spacing: 0.15em;
+        text-transform: uppercase;
+      }
+      h1 {
+        max-width: 22ch;
+        margin: 0 0 14px;
+        font-family: var(--serif);
+        font-size: clamp(2.1rem, 5vw, 3.7rem);
+        font-weight: 500;
+        line-height: 1.04;
+        letter-spacing: -0.03em;
+        text-wrap: balance;
+      }
+      .lede {
+        max-width: 64ch;
+        margin: 0;
+        color: var(--ink-soft);
+        font-size: clamp(1rem, 1.4vw, 1.12rem);
+        line-height: 1.65;
+      }
+      .player {
+        margin: 8px 0 0;
+        padding: 10px;
+        border: 1px solid var(--line);
+        border-radius: 24px;
+        background: var(--card);
+        box-shadow:
+          0 2px 4px rgba(19, 37, 31, 0.04),
+          0 26px 54px -34px rgba(19, 37, 31, 0.42);
+      }
+      video {
+        display: block;
+        width: 100%;
+        height: auto;
+        aspect-ratio: 16 / 9;
+        border-radius: 15px;
+        background: var(--ink);
+      }
+      .meta {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 8px 10px;
+        margin: 18px 0 0;
+        padding: 0;
+        list-style: none;
+      }
+      .meta li {
+        padding: 5px 11px;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        background: rgba(255, 253, 248, 0.62);
+        color: var(--ink-soft);
+        font-size: 12px;
+        font-weight: 700;
+      }
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin: 22px 0 0;
+      }
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 46px;
+        padding: 0 20px;
+        border: 1px solid transparent;
+        border-radius: 999px;
+        font-size: 13.5px;
+        font-weight: 750;
+        text-decoration: none;
+        transition:
+          transform 0.16s ease,
+          background-color 0.16s ease;
+      }
+      .btn:hover {
+        transform: translateY(-1px);
+      }
+      .btn-primary {
+        background: var(--green);
+        color: #fffdf8;
+        box-shadow: 0 10px 22px -12px rgba(20, 61, 47, 0.7);
+      }
+      .btn-primary:hover {
+        background: var(--green-deep);
+      }
+      .btn-ghost {
+        border-color: var(--line-strong);
+        background: rgba(255, 253, 248, 0.4);
+        color: var(--ink);
+      }
+      .btn-ghost:hover {
+        background: var(--card);
+      }
+      .note {
+        margin: 26px 0 0;
+        padding-top: 18px;
+        border-top: 1px solid var(--line);
+        color: var(--muted);
+        font-size: 12px;
+        line-height: 1.7;
+      }
+      .note strong {
+        color: var(--ink-soft);
+      }
+      @media (max-width: 560px) {
+        .wrap {
+          padding: 18px 14px 48px;
+        }
+        .player {
+          padding: 6px;
+          border-radius: 18px;
+        }
+        video {
+          border-radius: 13px;
+        }
+        .brand-sub {
+          display: none;
+        }
+        .actions .btn {
+          flex: 1 1 100%;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .btn {
+          transition: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="wrap">
+      <header class="top">
+        <a class="brand" href="./" aria-label="FileSure Company Stories — open the live page">
+          <span class="brand-mark" aria-hidden="true">▤</span>
+          <span>FileSure</span>
+          <span class="brand-sub">/ Company Stories</span>
+        </a>
+        <a class="back" href="./">Open the live page →</a>
+      </header>
+
+      <main>
+        <section class="hero" aria-labelledby="video-title">
+          <p class="kicker">Walkthrough video · Presenter edition</p>
+          <h1 id="video-title">FileSure Company Stories — a complete walkthrough</h1>
+          <p class="lede">
+            A six-minute tour of the page as a customer would use it: the story in sixty seconds, the year-by-year
+            timeline, the money charts, the eight findings hidden in the filings, and the real AI mistake that was
+            caught and fixed.
+          </p>
+        </section>
+
+        <div class="player">
+          <video controls preload="metadata" playsinline poster="./video-poster.png" width="1920" height="1080">
+            <source src="./walkthrough.mp4" type="video/mp4" />
+            Your browser cannot play this video inline. <a href="./walkthrough.mp4">Download or open the MP4</a>.
+          </video>
+        </div>
+
+        <ul class="meta" aria-label="Video details">
+          <li>6 min 34 s</li>
+          <li>1080p · H.264 + AAC</li>
+          <li>Presenter: Sneha Krishnamurthy</li>
+          <li>Recorded 30 Dec 2026</li>
+        </ul>
+
+        <div class="actions">
+          <a class="btn btn-primary" href="./">Explore the live page</a>
+          <a class="btn btn-ghost" href="./walkthrough.mp4" download>Download the MP4 (61 MB)</a>
+          <a class="btn btn-ghost" href="https://github.com/sneha-krishnamurthy3/FileSure" rel="noopener">Source on GitHub</a>
+        </div>
+
+        <p class="note">
+          <strong>If the player does not start,</strong> use “Download the MP4” or open
+          <a href="./walkthrough.mp4">walkthrough.mp4</a> directly. The page’s demo company, Kaveri Cold Chain
+          Private Limited, is invented; all built-in names, CINs, SRNs and figures are synthetic. Nothing here is
+          financial, legal or tax advice.
+        </p>
+      </main>
+    </div>
+  </body>
+</html>

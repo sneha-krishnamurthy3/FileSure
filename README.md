@@ -7,6 +7,10 @@ A first-time visitor should understand what happened to a company in about a min
 **Live page:** https://sneha-krishnamurthy3.github.io/FileSure/  
 (No sign-in. Works on a phone and a laptop. GitHub Pages serves the production build from the `gh-pages` branch; `main` holds the source.)
 
+**Walkthrough video (6 min 34 s, 1080p):** [Watch the video](https://sneha-krishnamurthy3.github.io/FileSure/watch.html) · [Direct MP4](https://sneha-krishnamurthy3.github.io/FileSure/walkthrough.mp4)
+
+**AI chat share links:** [Readable transcript](https://github.com/sneha-krishnamurthy3/FileSure/blob/main/ai-chats/2026-12-28-filesure-opencode-chat.md) · [Complete trace with every tool call](https://github.com/sneha-krishnamurthy3/FileSure/blob/main/ai-chats/2026-12-28-filesure-opencode-chat-with-tools.md)
+
 ![Desktop hero](docs/screenshots/desktop-hero.png)
 
 <p align="center">
