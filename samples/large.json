@@ -1,0 +1,2087 @@
+{
+  "meta": {
+    "schemaVersion": "1.0",
+    "title": "Shri Venkateshwara Sundaram Precision Engineering and Cold Logistics Private Limited — long sample (24 years)",
+    "generatedAt": "2026-12-28",
+    "disclaimer": "Synthetic sample data for the FileSure take-home project. Not a real company."
+  },
+  "company": {
+    "name": "Shri Venkateshwara Sundaram Precision Engineering and Cold Logistics Private Limited",
+    "cin": "U29253TN2001PTC045678",
+    "status": "Active",
+    "incorporatedOn": "2001-05-12",
+    "industry": "Precision engineering & cold logistics",
+    "registeredOffice": "Plot No. 47-B, Phase II, Sidco Industrial Estate, Thirumudivakkam, Chennai, Tamil Nadu 600044",
+    "authorisedCapital": 250000000,
+    "paidUpCapital": 120000000,
+    "directors": [
+      {
+        "name": "Venkateshwara Sundaram Raghunathan",
+        "din": "00123456",
+        "designation": "Managing Director",
+        "appointedOn": "2001-05-12"
+      },
+      {
+        "name": "Lakshmi Priya Venkateshwara Sundaram",
+        "din": "03456789",
+        "designation": "Director",
+        "appointedOn": "2001-05-12"
+      }
+    ]
+  },
+  "filings": [
+    {
+      "id": "LG-001",
+      "srn": "LG02DPT001",
+      "form": "DPT-3",
+      "filedAt": "2002-06-25",
+      "periodLabel": "FY 2001-02",
+      "periodEnd": "2002-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-002",
+      "srn": "LG02ADT002",
+      "form": "ADT-1",
+      "filedAt": "2002-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-003",
+      "srn": "LG02AOC003",
+      "form": "AOC-4",
+      "filedAt": "2002-10-20",
+      "periodLabel": "FY 2001-02",
+      "periodEnd": "2002-03-31",
+      "agmDate": "2002-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2001-02.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 85000000,
+        "otherIncome": 680000,
+        "totalIncome": 85680000,
+        "totalExpenses": 77968800,
+        "profitBeforeTax": 7711200,
+        "taxExpense": 1927800,
+        "netProfit": 5783400,
+        "financeCosts": 1020000
+      }
+    },
+    {
+      "id": "LG-004",
+      "srn": "LG02MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2002-11-18",
+      "periodLabel": "FY 2001-02",
+      "periodEnd": "2002-03-31",
+      "agmDate": "2002-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2001-02.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-005",
+      "srn": "LG03DPT001",
+      "form": "DPT-3",
+      "filedAt": "2003-06-25",
+      "periodLabel": "FY 2002-03",
+      "periodEnd": "2003-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-006",
+      "srn": "LG03ADT002",
+      "form": "ADT-1",
+      "filedAt": "2003-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Re-appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-007",
+      "srn": "LG03AOC003",
+      "form": "AOC-4",
+      "filedAt": "2003-10-20",
+      "periodLabel": "FY 2002-03",
+      "periodEnd": "2003-03-31",
+      "agmDate": "2003-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2002-03.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 99289242,
+        "otherIncome": 794314,
+        "totalIncome": 100083556,
+        "totalExpenses": 91145289,
+        "profitBeforeTax": 8938267,
+        "taxExpense": 2234567,
+        "netProfit": 6703700,
+        "financeCosts": 1191471,
+        "comparatives": {
+          "periodEnd": "2002-03-31",
+          "revenueFromOperations": 85000000,
+          "otherIncome": 680000,
+          "totalIncome": 85680000,
+          "totalExpenses": 77968800,
+          "profitBeforeTax": 7711200,
+          "taxExpense": 1927800,
+          "netProfit": 5783400,
+          "financeCosts": 1020000
+        }
+      }
+    },
+    {
+      "id": "LG-008",
+      "srn": "LG03MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2003-11-18",
+      "periodLabel": "FY 2002-03",
+      "periodEnd": "2003-03-31",
+      "agmDate": "2003-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2002-03.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-009",
+      "srn": "LG04DPT001",
+      "form": "DPT-3",
+      "filedAt": "2004-06-25",
+      "periodLabel": "FY 2003-04",
+      "periodEnd": "2004-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-010",
+      "srn": "LG04ADT002",
+      "form": "ADT-1",
+      "filedAt": "2004-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Re-appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-011",
+      "srn": "LG04AOC003",
+      "form": "AOC-4",
+      "filedAt": "2004-10-20",
+      "periodLabel": "FY 2003-04",
+      "periodEnd": "2004-03-31",
+      "agmDate": "2004-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2003-04.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 110494775,
+        "otherIncome": 883958,
+        "totalIncome": 111378733,
+        "totalExpenses": 101770759,
+        "profitBeforeTax": 9607974,
+        "taxExpense": 2401994,
+        "netProfit": 7205980,
+        "financeCosts": 1325937,
+        "comparatives": {
+          "periodEnd": "2003-03-31",
+          "revenueFromOperations": 99289242,
+          "otherIncome": 794314,
+          "totalIncome": 100083556,
+          "totalExpenses": 91145289,
+          "profitBeforeTax": 8938267,
+          "taxExpense": 2234567,
+          "netProfit": 6703700,
+          "financeCosts": 1191471
+        }
+      }
+    },
+    {
+      "id": "LG-012",
+      "srn": "LG04MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2004-11-18",
+      "periodLabel": "FY 2003-04",
+      "periodEnd": "2004-03-31",
+      "agmDate": "2004-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2003-04.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-013",
+      "srn": "LG05DPT001",
+      "form": "DPT-3",
+      "filedAt": "2005-06-25",
+      "periodLabel": "FY 2004-05",
+      "periodEnd": "2005-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-014",
+      "srn": "LG05ADT002",
+      "form": "ADT-1",
+      "filedAt": "2005-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Re-appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-015",
+      "srn": "LG05AOC003",
+      "form": "AOC-4",
+      "filedAt": "2005-10-20",
+      "periodLabel": "FY 2004-05",
+      "periodEnd": "2005-03-31",
+      "agmDate": "2005-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2004-05.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 119693927,
+        "otherIncome": 957551,
+        "totalIncome": 120651478,
+        "totalExpenses": 110507145,
+        "profitBeforeTax": 10144333,
+        "taxExpense": 2536083,
+        "netProfit": 7608250,
+        "financeCosts": 1436327,
+        "comparatives": {
+          "periodEnd": "2004-03-31",
+          "revenueFromOperations": 110494775,
+          "otherIncome": 883958,
+          "totalIncome": 111378733,
+          "totalExpenses": 101770759,
+          "profitBeforeTax": 9607974,
+          "taxExpense": 2401994,
+          "netProfit": 7205980,
+          "financeCosts": 1325937
+        }
+      }
+    },
+    {
+      "id": "LG-016",
+      "srn": "LG05MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2005-11-18",
+      "periodLabel": "FY 2004-05",
+      "periodEnd": "2005-03-31",
+      "agmDate": "2005-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2004-05.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-017",
+      "srn": "LG06DPT001",
+      "form": "DPT-3",
+      "filedAt": "2006-06-25",
+      "periodLabel": "FY 2005-06",
+      "periodEnd": "2006-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-018",
+      "srn": "LG06ADT002",
+      "form": "ADT-1",
+      "filedAt": "2006-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Re-appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-019",
+      "srn": "LG06AOC003",
+      "form": "AOC-4",
+      "filedAt": "2006-10-20",
+      "periodLabel": "FY 2005-06",
+      "periodEnd": "2006-03-31",
+      "agmDate": "2006-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2005-06.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 134304920,
+        "otherIncome": 1074439,
+        "totalIncome": 135379359,
+        "totalExpenses": 123829305,
+        "profitBeforeTax": 11550054,
+        "taxExpense": 2887514,
+        "netProfit": 8662540,
+        "financeCosts": 1611659,
+        "comparatives": {
+          "periodEnd": "2005-03-31",
+          "revenueFromOperations": 119693927,
+          "otherIncome": 957551,
+          "totalIncome": 120651478,
+          "totalExpenses": 110507145,
+          "profitBeforeTax": 10144333,
+          "taxExpense": 2536083,
+          "netProfit": 7608250,
+          "financeCosts": 1436327
+        }
+      }
+    },
+    {
+      "id": "LG-020",
+      "srn": "LG06MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2006-11-18",
+      "periodLabel": "FY 2005-06",
+      "periodEnd": "2006-03-31",
+      "agmDate": "2006-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2005-06.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-021",
+      "srn": "LG07DPT001",
+      "form": "DPT-3",
+      "filedAt": "2007-06-25",
+      "periodLabel": "FY 2006-07",
+      "periodEnd": "2007-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-022",
+      "srn": "LG07ADT002",
+      "form": "ADT-1",
+      "filedAt": "2007-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-023",
+      "srn": "LG07AOC003",
+      "form": "AOC-4",
+      "filedAt": "2007-10-20",
+      "periodLabel": "FY 2006-07",
+      "periodEnd": "2007-03-31",
+      "agmDate": "2007-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2006-07.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 157786116,
+        "otherIncome": 1262289,
+        "totalIncome": 159048405,
+        "totalExpenses": 144742634,
+        "profitBeforeTax": 14305771,
+        "taxExpense": 3576443,
+        "netProfit": 10729328,
+        "financeCosts": 1893433,
+        "comparatives": {
+          "periodEnd": "2006-03-31",
+          "revenueFromOperations": 134304920,
+          "otherIncome": 1074439,
+          "totalIncome": 135379359,
+          "totalExpenses": 123829305,
+          "profitBeforeTax": 11550054,
+          "taxExpense": 2887514,
+          "netProfit": 8662540,
+          "financeCosts": 1611659
+        }
+      }
+    },
+    {
+      "id": "LG-024",
+      "srn": "LG07MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2007-11-18",
+      "periodLabel": "FY 2006-07",
+      "periodEnd": "2007-03-31",
+      "agmDate": "2007-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2006-07.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-025",
+      "srn": "LG08DPT001",
+      "form": "DPT-3",
+      "filedAt": "2008-06-25",
+      "periodLabel": "FY 2007-08",
+      "periodEnd": "2008-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-026",
+      "srn": "LG08ADT002",
+      "form": "ADT-1",
+      "filedAt": "2008-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Re-appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-027",
+      "srn": "LG08AOC003",
+      "form": "AOC-4",
+      "filedAt": "2008-10-20",
+      "periodLabel": "FY 2007-08",
+      "periodEnd": "2008-03-31",
+      "agmDate": "2008-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2007-08.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 183150683,
+        "otherIncome": 1465205,
+        "totalIncome": 184615888,
+        "totalExpenses": 167008431,
+        "profitBeforeTax": 17607457,
+        "taxExpense": 4401864,
+        "netProfit": 13205593,
+        "financeCosts": 2197808,
+        "comparatives": {
+          "periodEnd": "2007-03-31",
+          "revenueFromOperations": 157786116,
+          "otherIncome": 1262289,
+          "totalIncome": 159048405,
+          "totalExpenses": 144742634,
+          "profitBeforeTax": 14305771,
+          "taxExpense": 3576443,
+          "netProfit": 10729328,
+          "financeCosts": 1893433
+        }
+      }
+    },
+    {
+      "id": "LG-028",
+      "srn": "LG08MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2008-11-18",
+      "periodLabel": "FY 2007-08",
+      "periodEnd": "2008-03-31",
+      "agmDate": "2008-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2007-08.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-029",
+      "srn": "LG09DPT001",
+      "form": "DPT-3",
+      "filedAt": "2009-06-25",
+      "periodLabel": "FY 2008-09",
+      "periodEnd": "2009-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-030",
+      "srn": "LG09ADT002",
+      "form": "ADT-1",
+      "filedAt": "2009-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Re-appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-031",
+      "srn": "LG09AOC003",
+      "form": "AOC-4",
+      "filedAt": "2009-10-20",
+      "periodLabel": "FY 2008-09",
+      "periodEnd": "2009-03-31",
+      "agmDate": "2009-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2008-09.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 202204836,
+        "otherIncome": 1617639,
+        "totalIncome": 203822475,
+        "totalExpenses": 183766488,
+        "profitBeforeTax": 20055987,
+        "taxExpense": 5013997,
+        "netProfit": 15041990,
+        "financeCosts": 2426458,
+        "comparatives": {
+          "periodEnd": "2008-03-31",
+          "revenueFromOperations": 183150683,
+          "otherIncome": 1465205,
+          "totalIncome": 184615888,
+          "totalExpenses": 167008431,
+          "profitBeforeTax": 17607457,
+          "taxExpense": 4401864,
+          "netProfit": 13205593,
+          "financeCosts": 2197808
+        }
+      }
+    },
+    {
+      "id": "LG-032",
+      "srn": "LG09MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2009-11-18",
+      "periodLabel": "FY 2008-09",
+      "periodEnd": "2009-03-31",
+      "agmDate": "2009-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2008-09.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-033",
+      "srn": "LG10DPT001",
+      "form": "DPT-3",
+      "filedAt": "2010-06-25",
+      "periodLabel": "FY 2009-10",
+      "periodEnd": "2010-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-034",
+      "srn": "LG10ADT002",
+      "form": "ADT-1",
+      "filedAt": "2010-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Re-appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-035",
+      "srn": "LG10AOC003",
+      "form": "AOC-4",
+      "filedAt": "2010-10-20",
+      "periodLabel": "FY 2009-10",
+      "periodEnd": "2010-03-31",
+      "agmDate": "2010-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2009-10.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 219420583,
+        "otherIncome": 1755365,
+        "totalIncome": 221175948,
+        "totalExpenses": 199579940,
+        "profitBeforeTax": 21596008,
+        "taxExpense": 5399002,
+        "netProfit": 16197006,
+        "financeCosts": 2633047,
+        "comparatives": {
+          "periodEnd": "2009-03-31",
+          "revenueFromOperations": 202204836,
+          "otherIncome": 1617639,
+          "totalIncome": 203822475,
+          "totalExpenses": 183766488,
+          "profitBeforeTax": 20055987,
+          "taxExpense": 5013997,
+          "netProfit": 15041990,
+          "financeCosts": 2426458
+        }
+      }
+    },
+    {
+      "id": "LG-036",
+      "srn": "LG10MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2010-11-18",
+      "periodLabel": "FY 2009-10",
+      "periodEnd": "2010-03-31",
+      "agmDate": "2010-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2009-10.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-037",
+      "srn": "LG11DPT001",
+      "form": "DPT-3",
+      "filedAt": "2011-06-25",
+      "periodLabel": "FY 2010-11",
+      "periodEnd": "2011-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-038",
+      "srn": "LG11ADT002",
+      "form": "ADT-1",
+      "filedAt": "2011-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Re-appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-039",
+      "srn": "LG11AOC003",
+      "form": "AOC-4",
+      "filedAt": "2011-10-20",
+      "periodLabel": "FY 2010-11",
+      "periodEnd": "2011-03-31",
+      "agmDate": "2011-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2010-11.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 248533699,
+        "otherIncome": 1988270,
+        "totalIncome": 250521969,
+        "totalExpenses": 226827030,
+        "profitBeforeTax": 23694939,
+        "taxExpense": 5923735,
+        "netProfit": 17771204,
+        "financeCosts": 2982404,
+        "comparatives": {
+          "periodEnd": "2010-03-31",
+          "revenueFromOperations": 219420583,
+          "otherIncome": 1755365,
+          "totalIncome": 221175948,
+          "totalExpenses": 199579940,
+          "profitBeforeTax": 21596008,
+          "taxExpense": 5399002,
+          "netProfit": 16197006,
+          "financeCosts": 2633047
+        }
+      }
+    },
+    {
+      "id": "LG-040",
+      "srn": "LG11MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2011-11-18",
+      "periodLabel": "FY 2010-11",
+      "periodEnd": "2011-03-31",
+      "agmDate": "2011-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2010-11.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-041",
+      "srn": "LG12DPT001",
+      "form": "DPT-3",
+      "filedAt": "2012-06-25",
+      "periodLabel": "FY 2011-12",
+      "periodEnd": "2012-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-042",
+      "srn": "LG12ADT002",
+      "form": "ADT-1",
+      "filedAt": "2012-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-043",
+      "srn": "LG12AOC003",
+      "form": "AOC-4",
+      "filedAt": "2012-10-20",
+      "periodLabel": "FY 2011-12",
+      "periodEnd": "2012-03-31",
+      "agmDate": "2012-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2011-12.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 292781427,
+        "otherIncome": 2342251,
+        "totalIncome": 295123678,
+        "totalExpenses": 267841162,
+        "profitBeforeTax": 27282516,
+        "taxExpense": 6820629,
+        "netProfit": 20461887,
+        "financeCosts": 3513377,
+        "comparatives": {
+          "periodEnd": "2011-03-31",
+          "revenueFromOperations": 248533699,
+          "otherIncome": 1988270,
+          "totalIncome": 250521969,
+          "totalExpenses": 226827030,
+          "profitBeforeTax": 23694939,
+          "taxExpense": 5923735,
+          "netProfit": 17771204,
+          "financeCosts": 2982404
+        }
+      }
+    },
+    {
+      "id": "LG-044",
+      "srn": "LG12MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2012-11-18",
+      "periodLabel": "FY 2011-12",
+      "periodEnd": "2012-03-31",
+      "agmDate": "2012-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2011-12.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-045",
+      "srn": "LG13DPT001",
+      "form": "DPT-3",
+      "filedAt": "2013-06-25",
+      "periodLabel": "FY 2012-13",
+      "periodEnd": "2013-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-046",
+      "srn": "LG13ADT002",
+      "form": "ADT-1",
+      "filedAt": "2013-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Re-appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-047",
+      "srn": "LG13AOC003",
+      "form": "AOC-4",
+      "filedAt": "2013-10-20",
+      "periodLabel": "FY 2012-13",
+      "periodEnd": "2013-03-31",
+      "agmDate": "2013-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2012-13.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 337308931,
+        "otherIncome": 2698471,
+        "totalIncome": 340007402,
+        "totalExpenses": 308130333,
+        "profitBeforeTax": 31877069,
+        "taxExpense": 7969267,
+        "netProfit": 23907802,
+        "financeCosts": 4047707,
+        "comparatives": {
+          "periodEnd": "2012-03-31",
+          "revenueFromOperations": 292781427,
+          "otherIncome": 2342251,
+          "totalIncome": 295123678,
+          "totalExpenses": 267841162,
+          "profitBeforeTax": 27282516,
+          "taxExpense": 6820629,
+          "netProfit": 20461887,
+          "financeCosts": 3513377
+        }
+      }
+    },
+    {
+      "id": "LG-048",
+      "srn": "LG13MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2013-11-18",
+      "periodLabel": "FY 2012-13",
+      "periodEnd": "2013-03-31",
+      "agmDate": "2013-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2012-13.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-049",
+      "srn": "LG14DPT001",
+      "form": "DPT-3",
+      "filedAt": "2014-06-25",
+      "periodLabel": "FY 2013-14",
+      "periodEnd": "2014-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-050",
+      "srn": "LG14ADT002",
+      "form": "ADT-1",
+      "filedAt": "2014-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Re-appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-051",
+      "srn": "LG14AOC003",
+      "form": "AOC-4",
+      "filedAt": "2014-10-20",
+      "periodLabel": "FY 2013-14",
+      "periodEnd": "2014-03-31",
+      "agmDate": "2014-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2013-14.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 369823969,
+        "otherIncome": 2958592,
+        "totalIncome": 372782561,
+        "totalExpenses": 336090188,
+        "profitBeforeTax": 36692373,
+        "taxExpense": 9173093,
+        "netProfit": 27519280,
+        "financeCosts": 4437888,
+        "comparatives": {
+          "periodEnd": "2013-03-31",
+          "revenueFromOperations": 337308931,
+          "otherIncome": 2698471,
+          "totalIncome": 340007402,
+          "totalExpenses": 308130333,
+          "profitBeforeTax": 31877069,
+          "taxExpense": 7969267,
+          "netProfit": 23907802,
+          "financeCosts": 4047707
+        }
+      }
+    },
+    {
+      "id": "LG-052",
+      "srn": "LG14MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2014-11-18",
+      "periodLabel": "FY 2013-14",
+      "periodEnd": "2014-03-31",
+      "agmDate": "2014-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2013-14.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-053",
+      "srn": "LG15DPT001",
+      "form": "DPT-3",
+      "filedAt": "2015-06-25",
+      "periodLabel": "FY 2014-15",
+      "periodEnd": "2015-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-054",
+      "srn": "LG15ADT002",
+      "form": "ADT-1",
+      "filedAt": "2015-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Re-appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-055",
+      "srn": "LG15AOC003",
+      "form": "AOC-4",
+      "filedAt": "2015-10-20",
+      "periodLabel": "FY 2014-15",
+      "periodEnd": "2015-03-31",
+      "agmDate": "2015-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2014-15.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 402792136,
+        "otherIncome": 3222337,
+        "totalIncome": 406014473,
+        "totalExpenses": 363854750,
+        "profitBeforeTax": 42159723,
+        "taxExpense": 10539931,
+        "netProfit": 31619792,
+        "financeCosts": 4833506,
+        "comparatives": {
+          "periodEnd": "2014-03-31",
+          "revenueFromOperations": 369823969,
+          "otherIncome": 2958592,
+          "totalIncome": 372782561,
+          "totalExpenses": 336090188,
+          "profitBeforeTax": 36692373,
+          "taxExpense": 9173093,
+          "netProfit": 27519280,
+          "financeCosts": 4437888
+        }
+      }
+    },
+    {
+      "id": "LG-056",
+      "srn": "LG15MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2015-11-18",
+      "periodLabel": "FY 2014-15",
+      "periodEnd": "2015-03-31",
+      "agmDate": "2015-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2014-15.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-057",
+      "srn": "LG16DPT001",
+      "form": "DPT-3",
+      "filedAt": "2016-06-25",
+      "periodLabel": "FY 2015-16",
+      "periodEnd": "2016-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-058",
+      "srn": "LG16ADT002",
+      "form": "ADT-1",
+      "filedAt": "2016-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Re-appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-059",
+      "srn": "LG16AOC003",
+      "form": "AOC-4",
+      "filedAt": "2016-10-20",
+      "periodLabel": "FY 2015-16",
+      "periodEnd": "2016-03-31",
+      "agmDate": "2016-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2015-16.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 460494856,
+        "otherIncome": 3683959,
+        "totalIncome": 464178815,
+        "totalExpenses": 414605830,
+        "profitBeforeTax": 49572985,
+        "taxExpense": 12393246,
+        "netProfit": 37179739,
+        "financeCosts": 5525938,
+        "comparatives": {
+          "periodEnd": "2015-03-31",
+          "revenueFromOperations": 402792136,
+          "otherIncome": 3222337,
+          "totalIncome": 406014473,
+          "totalExpenses": 363854750,
+          "profitBeforeTax": 42159723,
+          "taxExpense": 10539931,
+          "netProfit": 31619792,
+          "financeCosts": 4833506
+        }
+      }
+    },
+    {
+      "id": "LG-060",
+      "srn": "LG16MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2016-11-18",
+      "periodLabel": "FY 2015-16",
+      "periodEnd": "2016-03-31",
+      "agmDate": "2016-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2015-16.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-061",
+      "srn": "LG17DPT001",
+      "form": "DPT-3",
+      "filedAt": "2017-06-25",
+      "periodLabel": "FY 2016-17",
+      "periodEnd": "2017-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-062",
+      "srn": "LG17ADT002",
+      "form": "ADT-1",
+      "filedAt": "2017-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-063",
+      "srn": "LG17AOC003",
+      "form": "AOC-4",
+      "filedAt": "2017-10-20",
+      "periodLabel": "FY 2016-17",
+      "periodEnd": "2017-03-31",
+      "agmDate": "2017-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2016-17.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 542879932,
+        "otherIncome": 4343039,
+        "totalIncome": 547222971,
+        "totalExpenses": 489231234,
+        "profitBeforeTax": 57991737,
+        "taxExpense": 14497934,
+        "netProfit": 43493803,
+        "financeCosts": 6514559,
+        "comparatives": {
+          "periodEnd": "2016-03-31",
+          "revenueFromOperations": 460494856,
+          "otherIncome": 3683959,
+          "totalIncome": 464178815,
+          "totalExpenses": 414605830,
+          "profitBeforeTax": 49572985,
+          "taxExpense": 12393246,
+          "netProfit": 37179739,
+          "financeCosts": 5525938
+        }
+      }
+    },
+    {
+      "id": "LG-064",
+      "srn": "LG17MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2017-11-18",
+      "periodLabel": "FY 2016-17",
+      "periodEnd": "2017-03-31",
+      "agmDate": "2017-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2016-17.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-065",
+      "srn": "LG18DPT001",
+      "form": "DPT-3",
+      "filedAt": "2018-06-25",
+      "periodLabel": "FY 2017-18",
+      "periodEnd": "2018-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-066",
+      "srn": "LG18ADT002",
+      "form": "ADT-1",
+      "filedAt": "2018-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Re-appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-067",
+      "srn": "LG18AOC003",
+      "form": "AOC-4",
+      "filedAt": "2018-10-20",
+      "periodLabel": "FY 2017-18",
+      "periodEnd": "2018-03-31",
+      "agmDate": "2018-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2017-18.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 620250862,
+        "otherIncome": 4962007,
+        "totalIncome": 625212869,
+        "totalExpenses": 560877894,
+        "profitBeforeTax": 64334975,
+        "taxExpense": 16083744,
+        "netProfit": 48251231,
+        "financeCosts": 7443010,
+        "comparatives": {
+          "periodEnd": "2017-03-31",
+          "revenueFromOperations": 542879932,
+          "otherIncome": 4343039,
+          "totalIncome": 547222971,
+          "totalExpenses": 489231234,
+          "profitBeforeTax": 57991737,
+          "taxExpense": 14497934,
+          "netProfit": 43493803,
+          "financeCosts": 6514559
+        }
+      }
+    },
+    {
+      "id": "LG-068",
+      "srn": "LG18MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2018-11-18",
+      "periodLabel": "FY 2017-18",
+      "periodEnd": "2018-03-31",
+      "agmDate": "2018-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2017-18.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-069",
+      "srn": "LG19DPT001",
+      "form": "DPT-3",
+      "filedAt": "2019-06-25",
+      "periodLabel": "FY 2018-19",
+      "periodEnd": "2019-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-070",
+      "srn": "LG19ADT002",
+      "form": "ADT-1",
+      "filedAt": "2019-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Re-appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-071",
+      "srn": "LG19AOC003",
+      "form": "AOC-4",
+      "filedAt": "2019-10-20",
+      "periodLabel": "FY 2018-19",
+      "periodEnd": "2019-03-31",
+      "agmDate": "2019-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2018-19.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 676235565,
+        "otherIncome": 5409885,
+        "totalIncome": 681645450,
+        "totalExpenses": 612928536,
+        "profitBeforeTax": 68716914,
+        "taxExpense": 17179229,
+        "netProfit": 51537685,
+        "financeCosts": 8114827,
+        "comparatives": {
+          "periodEnd": "2018-03-31",
+          "revenueFromOperations": 620250862,
+          "otherIncome": 4962007,
+          "totalIncome": 625212869,
+          "totalExpenses": 560877894,
+          "profitBeforeTax": 64334975,
+          "taxExpense": 16083744,
+          "netProfit": 48251231,
+          "financeCosts": 7443010
+        }
+      }
+    },
+    {
+      "id": "LG-072",
+      "srn": "LG19MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2019-11-18",
+      "periodLabel": "FY 2018-19",
+      "periodEnd": "2019-03-31",
+      "agmDate": "2019-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2018-19.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-073",
+      "srn": "LG20DPT001",
+      "form": "DPT-3",
+      "filedAt": "2020-06-25",
+      "periodLabel": "FY 2019-20",
+      "periodEnd": "2020-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-074",
+      "srn": "LG20ADT002",
+      "form": "ADT-1",
+      "filedAt": "2020-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Re-appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-075",
+      "srn": "LG20AOC003",
+      "form": "AOC-4",
+      "filedAt": "2020-10-20",
+      "periodLabel": "FY 2019-20",
+      "periodEnd": "2020-03-31",
+      "agmDate": "2020-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2019-20.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 740566860,
+        "otherIncome": 5924535,
+        "totalIncome": 746491395,
+        "totalExpenses": 670205097,
+        "profitBeforeTax": 76286298,
+        "taxExpense": 19071575,
+        "netProfit": 57214723,
+        "financeCosts": 8886802,
+        "comparatives": {
+          "periodEnd": "2019-03-31",
+          "revenueFromOperations": 676235565,
+          "otherIncome": 5409885,
+          "totalIncome": 681645450,
+          "totalExpenses": 612928536,
+          "profitBeforeTax": 68716914,
+          "taxExpense": 17179229,
+          "netProfit": 51537685,
+          "financeCosts": 8114827
+        }
+      }
+    },
+    {
+      "id": "LG-076",
+      "srn": "LG20MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2020-11-18",
+      "periodLabel": "FY 2019-20",
+      "periodEnd": "2020-03-31",
+      "agmDate": "2020-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2019-20.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-077",
+      "srn": "LG21DPT001",
+      "form": "DPT-3",
+      "filedAt": "2021-06-25",
+      "periodLabel": "FY 2020-21",
+      "periodEnd": "2021-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-078",
+      "srn": "LG21ADT002",
+      "form": "ADT-1",
+      "filedAt": "2021-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Re-appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-079",
+      "srn": "LG21AOC003",
+      "form": "AOC-4",
+      "filedAt": "2021-10-20",
+      "periodLabel": "FY 2020-21",
+      "periodEnd": "2021-03-31",
+      "agmDate": "2021-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2020-21.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 854058646,
+        "otherIncome": 6832469,
+        "totalIncome": 860891115,
+        "totalExpenses": 768852424,
+        "profitBeforeTax": 92038691,
+        "taxExpense": 23009673,
+        "netProfit": 69029018,
+        "financeCosts": 10248704,
+        "comparatives": {
+          "periodEnd": "2020-03-31",
+          "revenueFromOperations": 740566860,
+          "otherIncome": 5924535,
+          "totalIncome": 746491395,
+          "totalExpenses": 670205097,
+          "profitBeforeTax": 76286298,
+          "taxExpense": 19071575,
+          "netProfit": 57214723,
+          "financeCosts": 8886802
+        }
+      }
+    },
+    {
+      "id": "LG-080",
+      "srn": "LG21MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2021-11-18",
+      "periodLabel": "FY 2020-21",
+      "periodEnd": "2021-03-31",
+      "agmDate": "2021-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2020-21.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-081",
+      "srn": "LG22DPT001",
+      "form": "DPT-3",
+      "filedAt": "2022-06-25",
+      "periodLabel": "FY 2021-22",
+      "periodEnd": "2022-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-082",
+      "srn": "LG22ADT002",
+      "form": "ADT-1",
+      "filedAt": "2022-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-083",
+      "srn": "LG22AOC003",
+      "form": "AOC-4",
+      "filedAt": "2022-10-20",
+      "periodLabel": "FY 2021-22",
+      "periodEnd": "2022-03-31",
+      "agmDate": "2022-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2021-22.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 1005603868,
+        "otherIncome": 8044831,
+        "totalIncome": 1013648699,
+        "totalExpenses": 899814345,
+        "profitBeforeTax": 113834354,
+        "taxExpense": 28458589,
+        "netProfit": 85375765,
+        "financeCosts": 12067246,
+        "comparatives": {
+          "periodEnd": "2021-03-31",
+          "revenueFromOperations": 854058646,
+          "otherIncome": 6832469,
+          "totalIncome": 860891115,
+          "totalExpenses": 768852424,
+          "profitBeforeTax": 92038691,
+          "taxExpense": 23009673,
+          "netProfit": 69029018,
+          "financeCosts": 10248704
+        }
+      }
+    },
+    {
+      "id": "LG-084",
+      "srn": "LG22MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2022-11-18",
+      "periodLabel": "FY 2021-22",
+      "periodEnd": "2022-03-31",
+      "agmDate": "2022-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2021-22.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-085",
+      "srn": "LG23DPT001",
+      "form": "DPT-3",
+      "filedAt": "2023-06-25",
+      "periodLabel": "FY 2022-23",
+      "periodEnd": "2023-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-086",
+      "srn": "LG23ADT002",
+      "form": "ADT-1",
+      "filedAt": "2023-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Re-appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-087",
+      "srn": "LG23AOC003",
+      "form": "AOC-4",
+      "filedAt": "2023-10-20",
+      "periodLabel": "FY 2022-23",
+      "periodEnd": "2023-03-31",
+      "agmDate": "2023-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2022-23.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 1138841393,
+        "otherIncome": 9110731,
+        "totalIncome": 1147952124,
+        "totalExpenses": 1015715340,
+        "profitBeforeTax": 132236784,
+        "taxExpense": 33059196,
+        "netProfit": 99177588,
+        "financeCosts": 13666097,
+        "comparatives": {
+          "periodEnd": "2022-03-31",
+          "revenueFromOperations": 1005603868,
+          "otherIncome": 8044831,
+          "totalIncome": 1013648699,
+          "totalExpenses": 899814345,
+          "profitBeforeTax": 113834354,
+          "taxExpense": 28458589,
+          "netProfit": 85375765,
+          "financeCosts": 12067246
+        }
+      }
+    },
+    {
+      "id": "LG-088",
+      "srn": "LG23MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2023-11-18",
+      "periodLabel": "FY 2022-23",
+      "periodEnd": "2023-03-31",
+      "agmDate": "2023-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2022-23.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-089",
+      "srn": "LG24DPT001",
+      "form": "DPT-3",
+      "filedAt": "2024-06-25",
+      "periodLabel": "FY 2023-24",
+      "periodEnd": "2024-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-090",
+      "srn": "LG24ADT002",
+      "form": "ADT-1",
+      "filedAt": "2024-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Re-appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-091",
+      "srn": "LG24AOC003",
+      "form": "AOC-4",
+      "filedAt": "2024-10-20",
+      "periodLabel": "FY 2023-24",
+      "periodEnd": "2024-03-31",
+      "agmDate": "2024-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2023-24.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 1236670676,
+        "otherIncome": 9893365,
+        "totalIncome": 1246564041,
+        "totalExpenses": 1104073532,
+        "profitBeforeTax": 142490509,
+        "taxExpense": 35622627,
+        "netProfit": 106867882,
+        "financeCosts": 14840048,
+        "comparatives": {
+          "periodEnd": "2023-03-31",
+          "revenueFromOperations": 1138841393,
+          "otherIncome": 9110731,
+          "totalIncome": 1147952124,
+          "totalExpenses": 1015715340,
+          "profitBeforeTax": 132236784,
+          "taxExpense": 33059196,
+          "netProfit": 99177588,
+          "financeCosts": 13666097
+        }
+      }
+    },
+    {
+      "id": "LG-092",
+      "srn": "LG24MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2024-11-18",
+      "periodLabel": "FY 2023-24",
+      "periodEnd": "2024-03-31",
+      "agmDate": "2024-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2023-24.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-093",
+      "srn": "LG25DPT001",
+      "form": "DPT-3",
+      "filedAt": "2025-06-25",
+      "periodLabel": "FY 2024-25",
+      "periodEnd": "2025-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "LG-094",
+      "srn": "LG25ADT002",
+      "form": "ADT-1",
+      "filedAt": "2025-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Re-appointment of statutory auditor for five years."
+    },
+    {
+      "id": "LG-095",
+      "srn": "LG25AOC003",
+      "form": "AOC-4",
+      "filedAt": "2025-10-20",
+      "periodLabel": "FY 2024-25",
+      "periodEnd": "2025-03-31",
+      "agmDate": "2025-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Audited financial statements for FY 2024-25.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 1363873667,
+        "otherIncome": 10910989,
+        "totalIncome": 1374784656,
+        "totalExpenses": 1221881224,
+        "profitBeforeTax": 152903432,
+        "taxExpense": 38225858,
+        "netProfit": 114677574,
+        "financeCosts": 16366484,
+        "comparatives": {
+          "periodEnd": "2024-03-31",
+          "revenueFromOperations": 1236670676,
+          "otherIncome": 9893365,
+          "totalIncome": 1246564041,
+          "totalExpenses": 1104073532,
+          "profitBeforeTax": 142490509,
+          "taxExpense": 35622627,
+          "netProfit": 106867882,
+          "financeCosts": 14840048
+        }
+      }
+    },
+    {
+      "id": "LG-096",
+      "srn": "LG25MGT004",
+      "form": "MGT-7A",
+      "filedAt": "2025-11-18",
+      "periodLabel": "FY 2024-25",
+      "periodEnd": "2025-03-31",
+      "agmDate": "2025-09-27",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2024-25.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "Venkateshwara Sundaram Raghunathan",
+            "din": "00123456",
+            "designation": "Managing Director",
+            "appointedOn": "2001-05-12"
+          },
+          {
+            "name": "Lakshmi Priya Venkateshwara Sundaram",
+            "din": "03456789",
+            "designation": "Director",
+            "appointedOn": "2001-05-12"
+          }
+        ]
+      }
+    },
+    {
+      "id": "LG-E01",
+      "srn": "LGEVT0001",
+      "form": "CHG-1",
+      "filedAt": "2012-08-20",
+      "status": "Filed",
+      "normalFee": 200,
+      "summary": "Creation of a working-capital charge.",
+      "charge": {
+        "chargeId": "1002998701",
+        "holderName": "Coromandel Commercial Bank Limited",
+        "amount": 30000000,
+        "chargeType": "creation",
+        "effectiveDate": "2012-08-10"
+      }
+    },
+    {
+      "id": "LG-E02",
+      "srn": "LGEVT0002",
+      "form": "CHG-4",
+      "filedAt": "2020-02-25",
+      "status": "Filed",
+      "normalFee": 100,
+      "summary": "Satisfaction of the 2012 working-capital charge.",
+      "charge": {
+        "chargeId": "1002998701",
+        "holderName": "Coromandel Commercial Bank Limited",
+        "amount": 30000000,
+        "chargeType": "satisfaction",
+        "effectiveDate": "2020-02-15"
+      }
+    },
+    {
+      "id": "LG-E03",
+      "srn": "LGEVT0003",
+      "form": "CHG-1",
+      "filedAt": "2021-11-15",
+      "status": "Filed",
+      "normalFee": 200,
+      "summary": "Creation of a term-loan charge for a new cold-storage block.",
+      "charge": {
+        "chargeId": "1005993402",
+        "holderName": "Coromandel Commercial Bank Limited",
+        "amount": 125000000,
+        "chargeType": "creation",
+        "effectiveDate": "2021-11-05"
+      }
+    }
+  ]
+}

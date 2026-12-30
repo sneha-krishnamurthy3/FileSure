@@ -1,0 +1,510 @@
+{
+  "meta": {
+    "schemaVersion": "1.0",
+    "title": "Kaveri Cold Chain Private Limited — illustrative filing pack",
+    "generatedAt": "2026-12-28",
+    "disclaimer": "Synthetic demo data for the FileSure take-home project. Not a real company."
+  },
+  "company": {
+    "name": "Kaveri Cold Chain Private Limited",
+    "cin": "U63030TN2016PTC112345",
+    "status": "Active",
+    "incorporatedOn": "2016-04-18",
+    "industry": "Cold storage & refrigerated logistics",
+    "registeredOffice": "14, Sathyamurthy Road, Ganapathy, Coimbatore, Tamil Nadu 641006",
+    "authorisedCapital": 100000000,
+    "paidUpCapital": 50000000,
+    "directors": [
+      {
+        "name": "S. Raghunathan",
+        "din": "00012345",
+        "designation": "Managing Director",
+        "appointedOn": "2016-04-18"
+      },
+      {
+        "name": "Meera Raghavan",
+        "din": "07891234",
+        "designation": "Additional Director",
+        "appointedOn": "2023-06-15"
+      }
+    ]
+  },
+  "filings": [
+    {
+      "id": "FIL-001",
+      "srn": "AA1908451",
+      "form": "ADT-1",
+      "filedAt": "2019-10-03",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Appointment of statutory auditor (M/s Iyer & Associates) for five years."
+    },
+    {
+      "id": "FIL-002",
+      "srn": "AA1908776",
+      "form": "CHG-1",
+      "filedAt": "2019-11-08",
+      "status": "Filed",
+      "normalFee": 200,
+      "summary": "Creation of a working-capital charge by hypothecation of current assets.",
+      "charge": {
+        "chargeId": "1004512001",
+        "holderName": "Nilgiri Commercial Bank Limited",
+        "amount": 65000000,
+        "chargeType": "creation",
+        "effectiveDate": "2019-10-30"
+      }
+    },
+    {
+      "id": "FIL-003",
+      "srn": "AA2010234",
+      "form": "AOC-4",
+      "filedAt": "2020-10-24",
+      "periodLabel": "FY 2019-20",
+      "periodEnd": "2020-03-31",
+      "agmDate": "2020-09-28",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "First audited financial statements in this pack.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 426000000,
+        "otherIncome": 3500000,
+        "totalIncome": 429500000,
+        "totalExpenses": 377500000,
+        "profitBeforeTax": 52000000,
+        "taxExpense": 12500000,
+        "netProfit": 39500000,
+        "financeCosts": 6200000
+      }
+    },
+    {
+      "id": "FIL-004",
+      "srn": "AA2011450",
+      "form": "MGT-7A",
+      "filedAt": "2020-11-21",
+      "periodLabel": "FY 2019-20",
+      "periodEnd": "2020-03-31",
+      "agmDate": "2020-09-28",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2019-20.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "S. Raghunathan",
+            "din": "00012345",
+            "designation": "Managing Director",
+            "appointedOn": "2016-04-18"
+          },
+          {
+            "name": "Lakshmi Narayanan",
+            "din": "01234567",
+            "designation": "Director",
+            "appointedOn": "2016-04-18"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FIL-005",
+      "srn": "AA2106120",
+      "form": "DPT-3",
+      "filedAt": "2021-06-25",
+      "periodLabel": "FY 2020-21",
+      "periodEnd": "2021-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "FIL-006",
+      "srn": "AA2110345",
+      "form": "AOC-4",
+      "filedAt": "2021-10-27",
+      "periodLabel": "FY 2020-21",
+      "periodEnd": "2021-03-31",
+      "agmDate": "2021-09-29",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Financial statements for FY 2020-21, with FY 2019-20 comparatives.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 369000,
+        "otherIncome": 4200,
+        "totalIncome": 373200,
+        "totalExpenses": 338500,
+        "profitBeforeTax": 34700,
+        "taxExpense": 10600,
+        "netProfit": 24100,
+        "financeCosts": 7100,
+        "comparatives": {
+          "periodEnd": "2020-03-31",
+          "revenueFromOperations": 426000,
+          "otherIncome": 3500,
+          "totalIncome": 429500,
+          "totalExpenses": 377500,
+          "profitBeforeTax": 52000,
+          "taxExpense": 12500,
+          "netProfit": 39500,
+          "financeCosts": 6200
+        }
+      }
+    },
+    {
+      "id": "FIL-007",
+      "srn": "AA2111988",
+      "form": "MGT-7A",
+      "filedAt": "2021-11-25",
+      "periodLabel": "FY 2020-21",
+      "periodEnd": "2021-03-31",
+      "agmDate": "2021-09-29",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2020-21.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "S. Raghunathan",
+            "din": "00012345",
+            "designation": "Managing Director",
+            "appointedOn": "2016-04-18"
+          },
+          {
+            "name": "Lakshmi Narayanan",
+            "din": "01234567",
+            "designation": "Director",
+            "appointedOn": "2016-04-18"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FIL-008",
+      "srn": "AA2204180",
+      "form": "CHG-4",
+      "filedAt": "2022-04-22",
+      "status": "Filed",
+      "normalFee": 100,
+      "summary": "Satisfaction of the working-capital charge created in 2019.",
+      "charge": {
+        "chargeId": "1004512001",
+        "holderName": "Nilgiri Commercial Bank Limited",
+        "amount": 65000000,
+        "chargeType": "satisfaction",
+        "effectiveDate": "2021-11-20"
+      }
+    },
+    {
+      "id": "FIL-009",
+      "srn": "AA2207630",
+      "form": "DIR-12",
+      "filedAt": "2022-09-12",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Cessation of Lakshmi Narayanan as Director.",
+      "directorChange": {
+        "directorName": "Lakshmi Narayanan",
+        "din": "01234567",
+        "changeType": "cessation",
+        "effectiveDate": "2022-08-31",
+        "designation": "Director"
+      }
+    },
+    {
+      "id": "FIL-010",
+      "srn": "AA2211542",
+      "form": "MGT-7A",
+      "filedAt": "2022-11-28",
+      "periodLabel": "FY 2021-22",
+      "periodEnd": "2022-03-31",
+      "agmDate": "2022-09-30",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2021-22. No AOC-4 for this year is present in the pack.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "S. Raghunathan",
+            "din": "00012345",
+            "designation": "Managing Director",
+            "appointedOn": "2016-04-18"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FIL-011",
+      "srn": "AA2307899",
+      "form": "DIR-12",
+      "filedAt": "2023-06-22",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Appointment of Meera Raghavan as an Additional Director.",
+      "directorChange": {
+        "directorName": "Meera Raghavan",
+        "din": "07891234",
+        "changeType": "appointment",
+        "effectiveDate": "2023-06-15",
+        "designation": "Additional Director"
+      }
+    },
+    {
+      "id": "FIL-012",
+      "srn": "AA2308340",
+      "form": "CHG-1",
+      "filedAt": "2023-07-18",
+      "status": "Filed",
+      "normalFee": 200,
+      "summary": "Creation of a term-loan charge for cold-storage expansion.",
+      "charge": {
+        "chargeId": "1006723401",
+        "holderName": "Nilgiri Commercial Bank Limited",
+        "amount": 145000000,
+        "chargeType": "creation",
+        "effectiveDate": "2023-07-10"
+      }
+    },
+    {
+      "id": "FIL-013",
+      "srn": "AA2311360",
+      "form": "MGT-7A",
+      "filedAt": "2023-11-27",
+      "periodLabel": "FY 2022-23",
+      "periodEnd": "2023-03-31",
+      "agmDate": "2023-09-29",
+      "status": "Filed",
+      "normalFee": 300,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2022-23.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "S. Raghunathan",
+            "din": "00012345",
+            "designation": "Managing Director",
+            "appointedOn": "2016-04-18"
+          },
+          {
+            "name": "Meera Raghavan",
+            "din": "07891234",
+            "designation": "Additional Director",
+            "appointedOn": "2023-06-15"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FIL-014",
+      "srn": "AA2311902",
+      "form": "AOC-4",
+      "filedAt": "2023-12-08",
+      "periodLabel": "FY 2022-23",
+      "periodEnd": "2023-03-31",
+      "agmDate": "2023-09-29",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 4000,
+      "summary": "Financial statements for FY 2022-23.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 618000000,
+        "otherIncome": 5800000,
+        "totalIncome": 623800000,
+        "totalExpenses": 552600000,
+        "profitBeforeTax": 71200000,
+        "taxExpense": 18000000,
+        "netProfit": 51800000,
+        "financeCosts": 10500000
+      }
+    },
+    {
+      "id": "FIL-015",
+      "srn": "AA2409120",
+      "form": "ADT-1",
+      "filedAt": "2024-10-01",
+      "status": "Filed",
+      "normalFee": 300,
+      "summary": "Re-appointment of statutory auditor (M/s Iyer & Associates) for five years."
+    },
+    {
+      "id": "FIL-016",
+      "srn": "AA2410220",
+      "form": "AOC-4",
+      "filedAt": "2024-10-25",
+      "periodLabel": "FY 2023-24",
+      "periodEnd": "2024-03-31",
+      "agmDate": "2024-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Financial statements for FY 2023-24, with FY 2022-23 comparatives.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 784000000,
+        "otherIncome": 7400000,
+        "totalIncome": 791400000,
+        "totalExpenses": 716200000,
+        "profitBeforeTax": 75200000,
+        "taxExpense": 19000000,
+        "netProfit": 56200000,
+        "financeCosts": 24400000,
+        "comparatives": {
+          "periodEnd": "2023-03-31",
+          "revenueFromOperations": 618000000,
+          "otherIncome": 5800000,
+          "totalIncome": 623800000,
+          "totalExpenses": 552600000,
+          "profitBeforeTax": 71200000,
+          "taxExpense": 18000000,
+          "netProfit": 53200000,
+          "financeCosts": 10500000
+        }
+      }
+    },
+    {
+      "id": "FIL-017",
+      "srn": "AA2410220",
+      "form": "AOC-4",
+      "filedAt": "2024-10-25",
+      "periodLabel": "FY 2023-24",
+      "periodEnd": "2024-03-31",
+      "agmDate": "2024-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Financial statements for FY 2023-24, with FY 2022-23 comparatives.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 784000000,
+        "otherIncome": 7400000,
+        "totalIncome": 791400000,
+        "totalExpenses": 716200000,
+        "profitBeforeTax": 75200000,
+        "taxExpense": 19000000,
+        "netProfit": 56200000,
+        "financeCosts": 24400000,
+        "comparatives": {
+          "periodEnd": "2023-03-31",
+          "revenueFromOperations": 618000000,
+          "otherIncome": 5800000,
+          "totalIncome": 623800000,
+          "totalExpenses": 552600000,
+          "profitBeforeTax": 71200000,
+          "taxExpense": 18000000,
+          "netProfit": 53200000,
+          "financeCosts": 10500000
+        }
+      }
+    },
+    {
+      "id": "FIL-018",
+      "srn": "AA2411495",
+      "form": "MGT-7",
+      "filedAt": "2024-11-25",
+      "periodLabel": "FY 2023-24",
+      "periodEnd": "2024-03-31",
+      "agmDate": "2024-09-27",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2023-24.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "S. Raghunathan",
+            "din": "00012345",
+            "designation": "Managing Director",
+            "appointedOn": "2016-04-18"
+          },
+          {
+            "name": "Meera Raghavan",
+            "din": "07891234",
+            "designation": "Additional Director",
+            "appointedOn": "2022-04-01"
+          }
+        ]
+      }
+    },
+    {
+      "id": "FIL-019",
+      "srn": "AA2506215",
+      "form": "DPT-3",
+      "filedAt": "2025-06-27",
+      "periodLabel": "FY 2024-25",
+      "periodEnd": "2025-03-31",
+      "status": "Filed",
+      "normalFee": 0,
+      "summary": "Return of deposits and exempted deposits — nil."
+    },
+    {
+      "id": "FIL-020",
+      "srn": "AA2510288",
+      "form": "AOC-4",
+      "filedAt": "2025-10-24",
+      "periodLabel": "FY 2023-24",
+      "periodEnd": "2025-03-31",
+      "agmDate": "2025-09-26",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Financial statements for FY 2024-25, with restated FY 2023-24 comparatives.",
+      "financials": {
+        "unit": "INR",
+        "revenueFromOperations": 861000000,
+        "otherIncome": 9100000,
+        "totalIncome": 870100000,
+        "totalExpenses": 802600000,
+        "profitBeforeTax": 67500000,
+        "taxExpense": 18400000,
+        "netProfit": 49100000,
+        "financeCosts": 28800000,
+        "comparatives": {
+          "periodEnd": "2024-03-31",
+          "revenueFromOperations": 778500000,
+          "otherIncome": 7400000,
+          "totalIncome": 785900000,
+          "totalExpenses": 712400000,
+          "profitBeforeTax": 73500000,
+          "taxExpense": 18600000,
+          "netProfit": 54900000,
+          "financeCosts": 24400000
+        }
+      }
+    },
+    {
+      "id": "FIL-021",
+      "srn": "AA2511530",
+      "form": "MGT-7",
+      "filedAt": "2025-11-24",
+      "periodLabel": "FY 2024-25",
+      "periodEnd": "2025-03-31",
+      "agmDate": "2025-09-26",
+      "status": "Filed",
+      "normalFee": 600,
+      "additionalFee": 0,
+      "summary": "Annual return for FY 2024-25.",
+      "annualReturn": {
+        "directors": [
+          {
+            "name": "S. Raghunathan",
+            "din": "00012345",
+            "designation": "Managing Director",
+            "appointedOn": "2016-04-18"
+          },
+          {
+            "name": "Meera Raghavan",
+            "din": "07891234",
+            "designation": "Additional Director",
+            "appointedOn": "2023-06-15"
+          }
+        ]
+      }
+    }
+  ]
+}

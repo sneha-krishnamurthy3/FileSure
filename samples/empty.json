@@ -1,0 +1,16 @@
+{
+  "meta": {
+    "schemaVersion": "1.0",
+    "title": "Sundaram Logistics Private Limited — empty sample",
+    "generatedAt": "2026-12-28"
+  },
+  "company": {
+    "name": "Sundaram Logistics Private Limited",
+    "cin": "U63030TN2018PTC123456",
+    "status": "Active",
+    "incorporatedOn": "2018-06-11",
+    "industry": "Logistics",
+    "registeredOffice": "Chennai, Tamil Nadu"
+  },
+  "filings": []
+}
